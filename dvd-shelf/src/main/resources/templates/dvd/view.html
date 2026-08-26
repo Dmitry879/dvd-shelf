@@ -5,6 +5,7 @@
 	<head>
 		<title>DVD Details</title>
 		<th:block th:replace="~{fragments/layout :: head}"></th:block>
+		<link rel="stylesheet" th:href="@{/css/dvd-view.css}">
 	</head>
 	
 	<body class="text-white">
@@ -30,7 +31,7 @@
 				
 				<div class="col-md-9">
 				
-					<p><strong>Description:</strong> <span th:text="${dvd.description}"></span></p>
+					<p><strong>Description:</strong> <span th:text="${dvd.description}" class="dvd-details"></span></p>
 					
 					<p><strong>Genres:</strong>
 						<span th:each="genre, iterStat : ${dvd.genres}">
@@ -52,8 +53,14 @@
 						</div>
 					</div>
 					
-					<p><strong>Bonus Materials:</strong> <span th:text="${dvd.bonusMaterials}"></span></p>
-					<p><strong>Specifications:</strong> <span th:text="${dvd.specifications}"></span></p>
+					<p>
+						<strong>Bonus Materials:</strong>
+						<span th:text="${dvd.bonusMaterials}" class="dvd-details"></span>
+					</p>
+					<p>
+						<strong>Specifications:</strong>
+						<span th:text="${dvd.specifications}" class="dvd-details"></span>
+					</p>
 				
 				</div>
 			

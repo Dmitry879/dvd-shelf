@@ -54,7 +54,7 @@ public class DvdRequest {
 	private LocalDate arrivalDate;
 	
 	@NotNull(message = "Price is required.")
-	@DecimalMin(value = "0.0", inclusive = false, message = "Price must be greater than 0.")
+	@DecimalMin(value = "0.00", inclusive = false, message = "Price must be greater than 0.")
 	private BigDecimal price;
 	
 	@Min(value = 1, message = "Quantity must be at least 1.")
