@@ -24,5 +24,12 @@ public interface AccountRepository extends JpaRepository<Account, Long> {
 	 * @return
 	 */
 	boolean existsByUsername(String username);
+	
+	/**
+	 * Check if email already exists during registration
+	 * @param email
+	 * @return
+	 */
+	boolean existsByEmail(String email);
 
 }

@@ -1,0 +1,7 @@
+com.gcu.dvdshelf
+com.gcu.dvdshelf.controllers
+com.gcu.dvdshelf.dtos
+com.gcu.dvdshelf.entities
+com.gcu.dvdshelf.repositories
+com.gcu.dvdshelf.security
+com.gcu.dvdshelf.services

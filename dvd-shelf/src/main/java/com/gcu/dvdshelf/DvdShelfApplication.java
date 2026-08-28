@@ -10,5 +10,4 @@ public class DvdShelfApplication {
 		
 		SpringApplication.run(DvdShelfApplication.class, args);
 	}
-
 }

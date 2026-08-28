@@ -54,6 +54,11 @@ public class EmployeeServiceImpl implements EmployeeService {
 			return false;
 		}
 		
+		if (accRepo.existsByEmail(request.getEmail())) {
+			logger.warn("Registration failed - email already exists: {}", request.getEmail());
+			return false;
+		}
+		
 		var account = new Account();
 		account.setUsername(request.getUsername());
 		account.setPassword(encoder.encode(request.getPassword()));
